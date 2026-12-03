@@ -6,9 +6,9 @@ metadata:
 spec:
   project: app1-project
   source:
-    repoURL: https://github.com/CloudWithVarJosh/app1-frontend-config.git
+    repoURL: https://github.com/ashjd1/argoCD-platform-config.git
     targetRevision: HEAD
-    path: frontend
+    path: 05-Projects/app1-frontend-config/frontend
   destination:
     server: https://kubernetes.default.svc
     namespace: app1-ns
